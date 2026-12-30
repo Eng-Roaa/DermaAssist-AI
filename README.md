@@ -143,11 +143,8 @@ The model's original documentation and license should be consulted for details r
 **Hardware Prototype:**  
 <img width="896" height="1200" alt="Prototype" src="https://github.com/user-attachments/assets/133b6779-60cc-4e6e-953a-24fd7ade54f8" />
 
-**Web Demo:**  
-https://dermaassistweb-roaaghanem.streamlit.app/
 
-
-## Screenshots
+## Screenshots from web Demo
 
 1. Main dashboard.
 <img width="783" height="393" alt="Main dashboard" src="https://github.com/user-attachments/assets/6be25e51-e731-4ab0-8b12-246d99da2161" />
