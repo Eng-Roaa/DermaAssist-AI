@@ -88,7 +88,7 @@ The DermaAssist AI web demonstration provides role-based access with different p
 ### 2. Reviewer – Read-Only Access
 
 **Username:** `reviewer`
-**Password** "Reader_Pass2026"
+
 
 **Permissions:**
 - View synthetic patient records.
