@@ -180,7 +180,7 @@ It is not a clinically validated medical device and must not be used to diagnose
 
 AI-generated outputs are experimental suggestions and should not replace professional medical evaluation.
 
-Further development, testing, and clinical validation would be required before any real-world clinical application.
+Further development of AI model, testing, and clinical validation would be required before any real-world clinical application.
 
 ## Intellectual Property and Third-Party Components
 
